@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技术支持 · Support — 格律 · Koku</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f3ec;
+      --card: #ffffff;
+      --ink: #1b2232;
+      --muted: #586274;
+      --border: rgba(27, 34, 50, 0.10);
+      --accent: #2c64d8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121722;
+        --card: #1a2130;
+        --ink: #f2f4f8;
+        --muted: #9aa6bb;
+        --border: rgba(255, 255, 255, 0.10);
+        --accent: #6aa2ff;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+    h1 { margin-top: 0; font-size: 1.8rem; }
+    h2 { margin-top: 1.8rem; font-size: 1.15rem; color: var(--accent); }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    ul { padding-left: 1.2rem; }
+    li { margin-bottom: 0.5rem; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>格律 · Koku 技术支持</h1>
+      <p class="meta">安静解题 · 精进 90 种数独逻辑技巧 · 支持 iPhone / iPhone Duo / iPad / Mac</p>
+
+      <h2>常见问题</h2>
+      <ul>
+        <li><strong>需要联网吗？</strong> 不需要。内置 3,000 道离线精选题库、每日一题、90 种逻辑技巧求解与拍照识别均完全在本机运行。</li>
+        <li><strong>如何在多台 Apple 设备间同步？</strong> 打开「偏好设置 → iCloud 云盘接力」，在各设备上选择同一个 iCloud 云盘文件夹即可静默接力对局。</li>
+        <li><strong>四级提示如何使用？</strong> 卡住时点击星光图标，依次进入「看范围 → 想一想 → 看推理 → 看结论」，前两级可直接收起提示自行填数。</li>
+        <li><strong>支持折叠屏与大屏吗？</strong> 支持。在 iPhone Duo 折叠状态下保持单手竖屏；展开内屏后自动适配横竖屏宽屏布局，可在偏好设置中切换左手数字键位置。</li>
+      </ul>
+
+      <h2>反馈与联系</h2>
+      <p>如遇到问题、需要帮助或有功能建议，请直接前往 GitHub Issues 提交反馈：<br />
+      <a href="https://github.com/zsr-chris/koku-docs/issues" target="_blank" rel="noopener">https://github.com/zsr-chris/koku-docs/issues</a></p>
+      <p class="meta">隐私政策：<a href="./privacy.html">查看隐私政策</a></p>
+
+      <hr />
+
+      <h1>Koku Support</h1>
+      <p class="meta">Quiet Sudoku &amp; 90 Logic Techniques · iPhone, iPhone Duo, iPad &amp; Mac</p>
+      <ul>
+        <li><strong>Does Koku work offline?</strong> Yes. All 3,000 curated puzzles, Daily Puzzles, 90 logic solvers, and on-device camera scanning run 100% offline.</li>
+        <li><strong>How do I sync across devices?</strong> Open Settings → iCloud Drive Handoff and select the same iCloud Drive folder on each device.</li>
+        <li><strong>Need help?</strong> Please open an issue at <a href="https://github.com/zsr-chris/koku-docs/issues" target="_blank" rel="noopener">https://github.com/zsr-chris/koku-docs/issues</a>.</li>
+      </ul>
+      <p class="meta"><a href="./privacy.html">Privacy Policy</a></p>
+    </div>
+  </main>
+</body>
+</html>
